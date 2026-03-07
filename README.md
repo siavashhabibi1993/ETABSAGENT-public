@@ -10,7 +10,7 @@ Describe what you want to do — draw elements, assign properties, retrieve resu
 
 ## Demo
 
-![Agent conversation UI](resources/ui_chat.png)
+![Agent conversation UI](resources/ui_chat.PNG)
 
 ---
 
